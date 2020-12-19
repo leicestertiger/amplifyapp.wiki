@@ -9,6 +9,8 @@ I then had to reauthenticate to GitHub. I tried deleting the webhooks but that d
 
 This time I got the message: You do not have a role attached to your app
 
+[https://docs.aws.amazon.com/amplify/latest/userguide/how-to-service-role-amplify-console.html](https://docs.aws.amazon.com/amplify/latest/userguide/how-to-service-role-amplify-console.html)
+
 
 
 
