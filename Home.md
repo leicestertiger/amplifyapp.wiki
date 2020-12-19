@@ -11,6 +11,8 @@ This time I got the message: You do not have a role attached to your app
 
 [https://docs.aws.amazon.com/amplify/latest/userguide/how-to-service-role-amplify-console.html](https://docs.aws.amazon.com/amplify/latest/userguide/how-to-service-role-amplify-console.html)
 
+The rest of the instructions were straight forward and I have a working app with Notes functionality.
 
+Overall a good experience, most of the instructions were clear and with a bit of persistence I resolved the build issues I had.
 
 
