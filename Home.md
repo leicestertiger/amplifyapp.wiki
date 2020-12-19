@@ -5,7 +5,7 @@ I found that the time that it said it would take was optimistic.
 
 I had an issue building after adding the backend and auth - CLI version needed to be set to latest in the Amplify Console > Build Settings > Build Image Settings.
 
-I then had to reauthenticate to GitHub. 
+I then had to reauthenticate to GitHub. I tried deleting the webhooks but that didn't help. I then deleted the Branch in the General Settings and tried reconnecting to the repo and it still failed.
 
 
 
