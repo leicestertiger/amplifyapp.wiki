@@ -7,5 +7,8 @@ I had an issue building after adding the backend and auth - CLI version needed t
 
 I then had to reauthenticate to GitHub. I tried deleting the webhooks but that didn't help. I then deleted the Branch in the General Settings and tried reconnecting to the repo and it still failed.
 
+This time I got the message: You do not have a role attached to your app
+
+
 
 
